@@ -7,7 +7,7 @@ COPLAND OS ENTERPRISE  v2.0.1
 [ OK ] navi user: lukassofka
 
 lain@navi:~$ whoami
-  student at VUT BUT
+  student at VUT FIT
 lain@navi:~$ cat interests.txt
   mathematics and cats
 lain@navi:~$ ls ~/projects
